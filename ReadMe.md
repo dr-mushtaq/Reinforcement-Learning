@@ -113,6 +113,7 @@ Star this repo if you find it useful ⭐
 
 <details> 
 <summary> <h2> Module 02 - ⚙️Markov Decision Processes </h2> </summary>
+ 
 | Topic Name/Tutorial  | Video | Code |Extra Resources|
 |---|---|---|---|
 |[**✅1-Introduction to Markov Decision Processes**](https://substack.com/home/post/p-155594915)| [1](https://youtu.be/rNIiiQPDTUg?si=mRYa7ttlvaOvUryk)[-2](https://youtu.be/lfHX2hHRMVQ?si=WQhhI19yJyswYUnw)|---|[1](https://youtu.be/Z-T0iJEXiwM?si=JjXltBnF6gbv2smQ)[-2](https://youtu.be/0MNVhXEX9to?si=ojI9-TpIA2dNgpdc)|
