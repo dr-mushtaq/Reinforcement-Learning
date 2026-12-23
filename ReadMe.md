@@ -122,6 +122,7 @@ Star this repo if you find it useful ⭐
 |[**✅4-Markov Reward Process : Return, Discount Factor, and Value Function**](https://coursesteach.com/mod/page/view.php?id=10685)| [1](https://youtu.be/lfHX2hHRMVQ?si=sdwc-LCKo9ustKRL)[-2](https://youtu.be/kJ2O3wAhBt8?si=vJJViWxvbLsVpyeh)|---|---|
 |[**✅5-Markov Reward Process: Value Function**](https://coursesteach.com/mod/page/view.php?id=10681&forceview=1)| [1](https://youtu.be/lfHX2hHRMVQ?si=sdwc-LCKo9ustKRL)[-2](https://www.youtube.com/watch?v=Xds05i1Mxdg))|---|---|
 |[**✅6-Bellman Equation**](https://coursesteach.com/mod/page/view.php?id=10681&forceview=1)| [1](https://youtu.be/7lifpeJnRZ8?si=Cbz_jx_HtBTjdVL4L)[-2](https://drive.google.com/file/d/1ipC-iAzvIidtYPm_NX6NNEDT1FKTxLCw/view?usp=sharing))|---|---|
+|[**✅7-MDP Explained: States, Actions, Policies & Values**](https://coursesteach.com/mod/page/view.php?id=10681&forceview=1)| [1](https://youtu.be/7lifpeJnRZ8?si=Cbz_jx_HtBTjdVL4L)[-2](https://youtu.be/ytiSrQ0rhHU?si=iQ5IlEEMV1qd8aG3))|---|---|
 |[**2- Introduction to Reinforcement Learning**](https://substack.com/home/post/p-155594915)| [1](https://youtu.be/_Y3zdjNPQ7c?si=xpn2sUywk_ATL30U)[-2](https://youtu.be/2pWv7GOvuf0?si=oWtXhuIefSTMriT0)|---|[1](https://youtu.be/Z-T0iJEXiwM?si=JjXltBnF6gbv2smQ)[-2](https://youtu.be/0MNVhXEX9to?si=ojI9-TpIA2dNgpdc)|
 </details>
 
